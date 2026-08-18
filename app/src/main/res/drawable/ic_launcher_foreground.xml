@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Main Folder Shape -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M31,33L46,33L54,41L77,41C79.21,41 81,42.79 81,45L81,69C81,71.21 79.21,73 77,73L31,73C28.79,73 27,71.21 27,69L27,37C27,34.79 28.79,33 31,33Z" />
+
+    <!-- Shortcut Arrow Icon (Bottom Right) -->
+    <path
+        android:fillColor="#0D47A1"
+        android:pathData="M70,58L70,70L82,70L82,58L77,58L77,65.5L66.5,55L63,58.5L73.5,69L66,69L66,74L78,74C80.2,74 82,72.2 82,70L82,58L70,58Z" />
+</vector>

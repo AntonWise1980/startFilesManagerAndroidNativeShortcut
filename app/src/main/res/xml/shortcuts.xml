@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="storage_settings"
+        android:enabled="true"
+        android:icon="@drawable/ic_tile_icon"
+        android:shortcutShortLabel="@string/shortcut_storage_title">
+        <intent
+            android:action="android.settings.INTERNAL_STORAGE_SETTINGS"
+            android:targetPackage="com.anton.nativefiles.pro"
+            android:targetClass="com.example.myapplication.MainActivity">
+            <extra android:name="action" android:value="open_storage_settings" />
+        </intent>
+    </shortcut>
+</shortcuts>

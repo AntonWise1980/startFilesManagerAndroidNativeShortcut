@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Dosyalar Kısayol</string>
+    <string name="error_title">Sistem Bileşeni Bulunamadı</string>
+    <string name="error_message">Saf dosya yöneticisi arayüzü bu cihazda bulunamadı. Bunun sebebi bir sistem güncellemesi veya cihaz kısıtlaması olabilir.</string>
+    <string name="ok">Tamam</string>
+    <string name="tile_label">Saf Dosyalar</string>
+    <string name="shortcut_storage_title">Depolama Durumu</string>
+</resources>

@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Native Files (Shortcut)</string>
+    <string name="error_title">System Component Not Found</string>
+    <string name="error_message">The native files interface is not available on this device. This may be due to a system update or device restriction.</string>
+    <string name="ok">OK</string>
+    <string name="tile_label">Native Files</string>
+    <string name="shortcut_storage_title">Storage Status</string>
+</resources>
